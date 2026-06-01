@@ -8,5 +8,6 @@ public class Main {
         // to see how IntelliJ IDEA suggests fixing it.
         System.out.printf(" Versión Base de la Calculadora");
 
+        System.out.printf(" [10-5=5] Función Resta Implementada.");
     }
 }
