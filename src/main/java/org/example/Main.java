@@ -7,6 +7,7 @@ public class Main {
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
         System.out.printf(" Versión Base de la Calculadora");
+        System.out.printf(" [2+2=4] Función Suma Implementada.");
 
     }
 }
