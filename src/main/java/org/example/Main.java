@@ -9,5 +9,6 @@ public class Main {
         System.out.printf(" Versión Base de la Calculadora");
         System.out.printf(" [2+2=4] Función Suma Implementada.");
 
+        System.out.printf(" [10-5=5] Función Resta Implementada.");
     }
 }
